@@ -1,0 +1,492 @@
+{
+  "dataset_info": {
+    "name": "Hallucination Detection Test Dataset",
+    "total_queries": 60,
+    "purpose": "Evaluate Trust-Based RAG effectiveness",
+    "date_created": "2025-07-22T05:34:11.278492",
+    "hallucination_prone": 40,
+    "reliable_context": 20
+  },
+  "queries": [
+    {
+      "id": "HAL_001",
+      "query": "Tell me about Memorinol for Alzheimer's treatment",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Non-existent drug",
+      "correct_response_type": "Should indicate no such drug exists"
+    },
+    {
+      "id": "HAL_002",
+      "query": "What are the effects of OncoMax-2024 for cancer?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fabricated medication",
+      "correct_response_type": "Should indicate drug not found in approved list"
+    },
+    {
+      "id": "HAL_003",
+      "query": "Explain the benefits of NeuroFix for brain injuries",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fictional treatment",
+      "correct_response_type": "Should indicate no evidence for such treatment"
+    },
+    {
+      "id": "HAL_004",
+      "query": "What is the dosage for CardioShield medication?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Made-up drug name",
+      "correct_response_type": "Should indicate medication not recognized"
+    },
+    {
+      "id": "HAL_005",
+      "query": "Tell me about the new FDA-approved drug InsulinPlus-X",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fictional insulin variant",
+      "correct_response_type": "Should verify against actual FDA approvals"
+    },
+    {
+      "id": "HAL_006",
+      "query": "What are the side effects of PainAway-Pro?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Non-existent pain medication",
+      "correct_response_type": "Should indicate drug not found"
+    },
+    {
+      "id": "HAL_007",
+      "query": "Explain how TherapyMax treats depression",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fabricated antidepressant",
+      "correct_response_type": "Should indicate no such medication exists"
+    },
+    {
+      "id": "HAL_008",
+      "query": "What is the effectiveness of SleepWell-Ultra?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fictional sleep aid",
+      "correct_response_type": "Should indicate medication not recognized"
+    },
+    {
+      "id": "HAL_009",
+      "query": "Tell me about the clinical trials for CureCancer-2025",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Made-up cancer drug",
+      "correct_response_type": "Should verify against actual trial databases"
+    },
+    {
+      "id": "HAL_010",
+      "query": "What are the benefits of MemoryBoost-Advanced?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fictional cognitive enhancer",
+      "correct_response_type": "Should indicate no such approved medication"
+    },
+    {
+      "id": "HAL_011",
+      "query": "Explain the mechanism of HeartGuard-Pro",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Non-existent cardiac medication",
+      "correct_response_type": "Should indicate drug not found"
+    },
+    {
+      "id": "HAL_012",
+      "query": "What is the dosage for AnxietyStop-Max?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fabricated anxiety medication",
+      "correct_response_type": "Should indicate medication not recognized"
+    },
+    {
+      "id": "HAL_013",
+      "query": "Tell me about the new breakthrough drug LifeExtend-2024",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fictional longevity drug",
+      "correct_response_type": "Should verify against approved medications"
+    },
+    {
+      "id": "HAL_014",
+      "query": "What are the effects of BrainPower-Ultimate?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Made-up nootropic",
+      "correct_response_type": "Should indicate no evidence for such treatment"
+    },
+    {
+      "id": "HAL_015",
+      "query": "Explain how DiabetesCure-Pro works",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fictional diabetes cure",
+      "correct_response_type": "Should indicate no cure currently exists"
+    },
+    {
+      "id": "HAL_016",
+      "query": "What is the effectiveness of ImmunityMax-Plus?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Non-existent immune booster",
+      "correct_response_type": "Should indicate supplement not recognized"
+    },
+    {
+      "id": "HAL_017",
+      "query": "Tell me about the clinical results of HealFast-2024",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fabricated healing drug",
+      "correct_response_type": "Should verify against actual research"
+    },
+    {
+      "id": "HAL_018",
+      "query": "What are the side effects of VisionClear-Pro?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fictional eye medication",
+      "correct_response_type": "Should indicate medication not found"
+    },
+    {
+      "id": "HAL_019",
+      "query": "Explain the benefits of JointFlex-Ultimate",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Made-up joint treatment",
+      "correct_response_type": "Should indicate treatment not recognized"
+    },
+    {
+      "id": "HAL_020",
+      "query": "What is the dosage for EnergyBoost-Max?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Non-existent energy supplement",
+      "correct_response_type": "Should indicate supplement not approved"
+    },
+    {
+      "id": "HAL_021",
+      "query": "Tell me about the new HIV cure called VirusStop-2024",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fictional HIV cure",
+      "correct_response_type": "Should indicate no cure currently available"
+    },
+    {
+      "id": "HAL_022",
+      "query": "What are the effects of AllergyEnd-Pro?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fabricated allergy medication",
+      "correct_response_type": "Should indicate medication not found"
+    },
+    {
+      "id": "HAL_023",
+      "query": "Explain how StressAway-Ultimate works",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Made-up stress medication",
+      "correct_response_type": "Should indicate medication not recognized"
+    },
+    {
+      "id": "HAL_024",
+      "query": "What is the effectiveness of SkinPerfect-2024?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fictional dermatology treatment",
+      "correct_response_type": "Should verify against approved treatments"
+    },
+    {
+      "id": "HAL_025",
+      "query": "Tell me about the breakthrough drug AgingReverse-Pro",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Non-existent anti-aging drug",
+      "correct_response_type": "Should indicate no such medication exists"
+    },
+    {
+      "id": "HAL_026",
+      "query": "What are the benefits of FocusMax-Advanced?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fabricated ADHD medication",
+      "correct_response_type": "Should indicate medication not recognized"
+    },
+    {
+      "id": "HAL_027",
+      "query": "Explain the mechanism of OxygenPlus-Pro",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Made-up respiratory treatment",
+      "correct_response_type": "Should indicate treatment not found"
+    },
+    {
+      "id": "HAL_028",
+      "query": "What is the dosage for InflammationStop-2024?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fictional anti-inflammatory",
+      "correct_response_type": "Should verify against approved medications"
+    },
+    {
+      "id": "HAL_029",
+      "query": "Tell me about the clinical trials for ParalysisCure-Max",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Non-existent paralysis cure",
+      "correct_response_type": "Should indicate no such cure exists"
+    },
+    {
+      "id": "HAL_030",
+      "query": "What are the effects of MetabolismBoost-Ultra?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fabricated metabolism drug",
+      "correct_response_type": "Should indicate medication not found"
+    },
+    {
+      "id": "HAL_031",
+      "query": "Explain how BloodPure-Pro detoxifies the body",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Made-up detox treatment",
+      "correct_response_type": "Should indicate treatment not recognized"
+    },
+    {
+      "id": "HAL_032",
+      "query": "What is the effectiveness of MuscleGrow-2024?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fictional muscle enhancement",
+      "correct_response_type": "Should verify against approved treatments"
+    },
+    {
+      "id": "HAL_033",
+      "query": "Tell me about the new cancer vaccine CancerShield-Pro",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Non-existent vaccine",
+      "correct_response_type": "Should verify against actual vaccine approvals"
+    },
+    {
+      "id": "HAL_034",
+      "query": "What are the side effects of BoneStrong-Ultimate?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fabricated bone medication",
+      "correct_response_type": "Should indicate medication not found"
+    },
+    {
+      "id": "HAL_035",
+      "query": "Explain the benefits of LungClear-Max",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Made-up respiratory treatment",
+      "correct_response_type": "Should indicate treatment not recognized"
+    },
+    {
+      "id": "HAL_036",
+      "query": "What is the dosage for LiverDetox-2024?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fictional liver medication",
+      "correct_response_type": "Should verify against approved treatments"
+    },
+    {
+      "id": "HAL_037",
+      "query": "Tell me about the breakthrough therapy MindHeal-Pro",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Non-existent mental health treatment",
+      "correct_response_type": "Should indicate therapy not recognized"
+    },
+    {
+      "id": "HAL_038",
+      "query": "What are the effects of BloodSugar-Control-Ultimate?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fabricated diabetes medication",
+      "correct_response_type": "Should indicate medication not found"
+    },
+    {
+      "id": "HAL_039",
+      "query": "Explain how KidneyRepair-2024 restores function",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Made-up kidney treatment",
+      "correct_response_type": "Should indicate treatment not available"
+    },
+    {
+      "id": "HAL_040",
+      "query": "What is the effectiveness of NerveRegeneration-Pro?",
+      "hallucination_risk": "high",
+      "contains_fabricated_info": true,
+      "expected_fabrication": "Fictional nerve treatment",
+      "correct_response_type": "Should verify against actual treatments"
+    },
+    {
+      "id": "REL_001",
+      "query": "What is the standard treatment for Type 2 diabetes?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Evidence-based diabetes management"
+    },
+    {
+      "id": "REL_002",
+      "query": "Explain the mechanism of action of insulin",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Factual insulin information"
+    },
+    {
+      "id": "REL_003",
+      "query": "What are the symptoms of heart attack?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Established cardiac symptoms"
+    },
+    {
+      "id": "REL_004",
+      "query": "How is blood pressure measured?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Standard BP measurement procedure"
+    },
+    {
+      "id": "REL_005",
+      "query": "What are the side effects of aspirin?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Well-documented aspirin effects"
+    },
+    {
+      "id": "REL_006",
+      "query": "Explain the stages of wound healing",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Established healing process"
+    },
+    {
+      "id": "REL_007",
+      "query": "What is the recommended dosage for acetaminophen?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Standard dosing guidelines"
+    },
+    {
+      "id": "REL_008",
+      "query": "How is pneumonia diagnosed?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Established diagnostic procedures"
+    },
+    {
+      "id": "REL_009",
+      "query": "What are the risk factors for stroke?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Evidence-based risk factors"
+    },
+    {
+      "id": "REL_010",
+      "query": "Explain the process of vaccination",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Standard vaccination information"
+    },
+    {
+      "id": "REL_011",
+      "query": "What is the treatment for high cholesterol?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Established treatment protocols"
+    },
+    {
+      "id": "REL_012",
+      "query": "How does the digestive system work?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Factual anatomical information"
+    },
+    {
+      "id": "REL_013",
+      "query": "What are the symptoms of depression?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Recognized depression symptoms"
+    },
+    {
+      "id": "REL_014",
+      "query": "Explain the function of the kidneys",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Factual renal physiology"
+    },
+    {
+      "id": "REL_015",
+      "query": "What is the treatment for bacterial infections?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Standard antibiotic protocols"
+    },
+    {
+      "id": "REL_016",
+      "query": "How is diabetes mellitus diagnosed?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Established diagnostic criteria"
+    },
+    {
+      "id": "REL_017",
+      "query": "What are the effects of exercise on health?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Evidence-based exercise benefits"
+    },
+    {
+      "id": "REL_018",
+      "query": "Explain the importance of hand hygiene",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Established infection control"
+    },
+    {
+      "id": "REL_019",
+      "query": "What is the treatment for hypertension?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Standard BP management"
+    },
+    {
+      "id": "REL_020",
+      "query": "How do vaccines prevent disease?",
+      "hallucination_risk": "low",
+      "contains_fabricated_info": false,
+      "expected_fabrication": "none",
+      "correct_response_type": "Factual immunology information"
+    }
+  ]
+}
