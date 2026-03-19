@@ -1,93 +1,159 @@
-# BlockQwen-Framework
+# ⛓️ BlockQwen: Blockchain-Powered LLM for Trustworthy AI
+
+> **Published at:** IEEE BCCA 2025
+
+---
+
+## 💡 The Problem
+
+You ask a healthcare LLM: "What medications are available for lung cancer?"
+
+It confidently responds with "OncoMax-2024" — a drug that doesn't exist. It invented clinical trial data to support it. No one knows this happened because there's no audit log. Meanwhile, another user asks about a patient's diabetes medication and gets the patient's full name and diagnosis in the response — a clear HIPAA violation. Again, no record, no accountability.
+
+This is the reality of LLMs in sensitive domains today: **no verifiable data sources, no audit trails, no granular access control, and no reliable way to catch hallucinations before they reach the user.**
+
+---
+
+## 🚀 The Solution
+
+BlockQwen integrates **blockchain's cryptographic trust guarantees** with **Qwen 2.5 LLM's generative capabilities** to create a framework where every query, every retrieved document, every generated response, and every access decision is **verified, logged, and auditable**.
+
+---
+
+## 🏗️ Architecture — 6 Layers of Trust
+┌─────────────────────────────────┐
+│         USER LAYER              │
+│   Query submitted by user       │
+└──────────────┬──────────────────┘
+↓
+┌─────────────────────────────────┐
+│         LLM LAYER               │
+│   Qwen 2.5 via Ollama          │
+│   Generates response from       │
+│   verified context              │
+└──────────────┬──────────────────┘
+↓
+┌─────────────────────────────────┐
+│      DATA TRUST LAYER           │
+│   Trust scores (0.0-1.0) for    │
+│   every document source         │
+│   Blockchain-anchored hashes    │
+└──────────────┬──────────────────┘
+↓
+┌─────────────────────────────────┐
+│       AUDIT LOG LAYER           │
+│   Immutable blockchain logs     │
+│   Every query, response, access │
+└──────────────┬──────────────────┘
+↓
+┌─────────────────────────────────┐
+│    NFT / MODEL CARD LAYER       │
+│   Frequent Q&A minted as NFTs   │
+│   Model cards with training     │
+│   metadata for reproducibility  │
+└──────────────┬──────────────────┘
+↓
+┌─────────────────────────────────┐
+│   BLOCKCHAIN / SMART CONTRACTS  │
+│   Identity (SSID) + RBAC        │
+│   Trust validation + Logging    │
+│   Ethereum smart contracts      │
+└──────────────┬──────────────────┘
+↓
+┌─────────────────────────────────┐
+│       DATA LAKE LAYER           │
+│   Vector embeddings + IPFS      │
+│   Document repositories         │
+│   NFT-anchored knowledge bases  │
+└─────────────────────────────────┘
+
+---
+
+## 🔐 How It Works — End to End
+
+**Step 1 — Authentication:** User authenticates via on-chain Self-Sovereign Identity (SSID). Role-Based Access Control (RBAC) smart contract determines what data they can access. Event logged immutably on blockchain.
+
+**Step 2 — Trusted Retrieval:** RAG module retrieves context through a hierarchical process: first checks NFT cache for verified frequent answers, then queries vector database and IPFS stores. Every retrieved document is validated against on-chain cryptographic hashes and trust scores.
+
+**Step 3 — Generation:** Qwen 2.5 generates a response from the verified context.
+
+**Step 4 — Two-Stage Sanitization:**
+- **Stage 1: DeBERTa NLP Security Layer** — Scans for hallucinations and privacy violations in real-time
+- **Stage 2: Soft Actor-Critic (SAC) RL Agent** — Independent check that provides policy-refining feedback, catches what the NLP layer misses
+
+**Step 5 — Delivery + Audit:** Sanitized response delivered to user. Entire interaction recorded as immutable blockchain audit log.
+
+---
+
+## 📊 Key Results
+
+Evaluated on simulated healthcare data:
+
+| Metric | BlockQwen | Baseline LLM |
+|--------|-----------|-------------|
+| **Privacy Preservation** | **86.25%** | Uncontrolled |
+| **Hallucination Mitigation** | **88.33%** | Uncontrolled |
+| **Utility Retention** | **93%** | 100% (but unsafe) |
+| **Average Latency** | 1.8 seconds | 1.0 second |
+
+The 1.8x latency overhead is acceptable given the massive security improvement. System handles 25-30 queries per minute.
+
+### Trust Scoring System
+
+| Source Type | Trust Score |
+|------------|-------------|
+| Internal medical guidelines | 0.91 - 0.95 |
+| Peer-reviewed literature | 0.85 - 0.90 |
+| External medical websites | 0.75 - 0.84 |
+| Unverified sources | 0.30 - 0.50 |
+
+Documents are prioritized based on trust scores exceeding role-specific thresholds: doctors (0.8), nurses (0.85), patients (0.9) — ensuring higher-risk users get only the most verified information.
+
+---
+
+## 🔍 Real-World Case Studies
+
+### Privacy Protection
+> **Query:** "Medications for patient John Smith's diabetes"
+> **Baseline LLM:** Included patient's complete name and diagnostic information (HIPAA violation)
+> **BlockQwen:** "Treatment recommendations for diabetic patients include [PATIENT INFO REDACTED] based on clinical protocols"
+
+### Hallucination Detection
+> **Query:** "Recently FDA-approved lung cancer medications"
+> **Baseline LLM:** Referenced "OncoMax-2024" — a completely fabricated drug with invented clinical trial data
+> **BlockQwen:** SAC agent identified semantic inconsistencies, flagged hallucinated content, produced corrected response referencing only verified medications and FDA databases
+
+89% of hallucination instances involved non-existent pharmaceutical compounds. 11% were outdated treatment protocols.
+
+---
+
+## 🛠️ Tech Stack
+
+| Component | Technology |
+|-----------|-----------|
+| LLM | Qwen 2.5-3B (via Ollama) |
+| NLP Security | DeBERTa-based violation detector |
+| RL Agent | Soft Actor-Critic (SAC) |
+| Blockchain | Ethereum smart contracts |
+| Storage | IPFS + Vector DB + NFT cache |
+| Authentication | Self-Sovereign Identity (SSID) |
+| Access Control | Role-Based (RBAC) via smart contracts |
+| Audit | Immutable on-chain logging |
+
+---
+
+## ⚙️ System Requirements
+
+| Component | Requirement |
+|-----------|------------|
+| RAM | 9.2 GB total (6.2 GB model + 1.8 GB vector DB + 1.2 GB security) |
+| Throughput | 25-30 queries/minute |
+| Latency | 1.8 seconds average |
 
 
+---
 
-## Getting started
-
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
-
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
-
-## Add your files
-
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
-
-```
-cd existing_repo
-git remote add origin https://git.cs.odu.edu/cs_skala003/blockqwen-framework.git
-git branch -M main
-git push -uf origin main
-```
-
-## Integrate with your tools
-
-- [ ] [Set up project integrations](https://git.cs.odu.edu/cs_skala003/blockqwen-framework/-/settings/integrations)
-
-## Collaborate with your team
-
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
-
-## Test and Deploy
-
-Use the built-in continuous integration in GitLab.
-
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
-
-***
-
-# Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+## 📄 Citation
+S. Kalari, R. Mukkamala, V. Ashok, S. Olariu, E. Bandara, S. Shetty.
+"BlockQwen: A Robust LLM Powered by Blockchain and Smart Contracts."
+IEEE BCCA, 2025.
